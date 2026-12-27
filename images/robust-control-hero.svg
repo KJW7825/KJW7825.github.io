@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 258" role="img" aria-labelledby="title desc">
+  <title id="title">Robust control feedback loop</title>
+  <desc id="desc">Perception Pipeline feeds Bias Estimator, Robust Controller, and Vehicle Dynamics. Sensor bias feedback returns to Perception Pipeline.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1l6 3-6 3" fill="none" stroke="#5278B1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="480" height="258" rx="16" fill="#F4F8FF"/>
+  <g fill="#E5EFFF" stroke="#CADDF8">
+    <rect x="34" y="32" width="174" height="56" rx="12"/>
+    <rect x="272" y="32" width="174" height="56" rx="12"/>
+    <rect x="272" y="132" width="174" height="56" rx="12"/>
+    <rect x="34" y="132" width="174" height="56" rx="12"/>
+  </g>
+  <g fill="none" stroke="#5278B1" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M214 60h51"/>
+    <path d="M359 94v31"/>
+    <path d="M266 160h-51"/>
+    <path d="M121 194v17q0 10-10 10H23q-9 0-9-9V69q0-9 9-9h5" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="#173B6C" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+    <text x="121" y="65">Perception Pipeline</text>
+    <text x="359" y="65">Bias Estimator</text>
+    <text x="359" y="165">Robust Controller</text>
+    <text x="121" y="165">Vehicle Dynamics</text>
+    <text x="130" y="227" fill="#48648E" font-size="13" font-weight="400" text-anchor="start">Sensor bias feedback</text>
+  </g>
+</svg>
